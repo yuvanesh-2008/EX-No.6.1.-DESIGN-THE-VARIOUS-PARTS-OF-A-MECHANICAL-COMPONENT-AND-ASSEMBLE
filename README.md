@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:06-12-2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -25,22 +25,32 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. Select Assemble → Joint.
+2. Select the first component.
+3. Select the second component.
+4. Choose the required joint type and click OK.
+STEP 7: Apply Motion Link
+1. Select Assemble → Motion Link.
+2. Select the required joints.
+3. Specify the motion relationship.
+4. Click OK to complete the operation.
+STEP 8: Check Component Movement
+1. Select the required joint in the Browser.
+2. Right-click and select Drive Joint.
+3. Enter the required motion value.
+4. Check whether the components move correctly.
+STEP 9: Ground the Base Component
+1. Select the Base component in the Browser.
+2. Right-click on the component.
+3. Select Ground.
+4. Verify that the base remains fixed during assembly movement.
+STEP 10: Inspect the Final Assembly
+1. Rotate the assembled model using the ViewCube.
+2. Check the alignment of all components.
+3. Verify the joint connections.
+4. Save the completed assembly design.
+<img width="1532" height="821" alt="Screenshot 2026-12-06 183147" src="https://github.com/user-attachments/assets/943b7964-7d28-44bc-8b06-24c67fb00664" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
@@ -63,6 +73,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+<img width="976" height="673" alt="Screenshot 2026-12-06 183315" src="https://github.com/user-attachments/assets/6c82aaf7-46c2-4725-886e-e15a8d94d758" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
